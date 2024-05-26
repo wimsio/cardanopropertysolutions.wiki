@@ -1,4 +1,7 @@
-Welcome to the cardanopropertysolutions wiki!
+
+![image](https://github.com/wimsio/cardanopropertysolutions/assets/44117539/de85fd10-22fa-40ee-8c4c-35adcba9d8ee)
+
+Welcome to the cardano Property Solutions wiki!
 
 **User Requirement Specifications Document**
 
